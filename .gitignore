@@ -1,0 +1,6 @@
+/public/uploads/items/*
+!/public/uploads/items/.gitkeep
+/public/uploads/receipts/*
+!/public/uploads/receipts/.gitkeep
+.DS_Store
+Thumbs.db
